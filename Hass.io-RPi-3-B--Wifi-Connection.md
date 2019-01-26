@@ -2,7 +2,7 @@ This gave me a hard time at first which is why I will include some instructions.
 
 If you want your Raspberry Pi on Wifi (not ethernet) here are the steps that I followed.
 
-1. Download my wifi-template from my [hassio_configs](https://github.com/ZinkNotTheMetal/HomeAssistant/tree/master/hassio_configs)
+1. Download my wifi-template from my [hassio_configs](https://github.com/ZinkNotTheMetal/HomeAssistant/tree/master/misc/rpi_hassio_configs)
 
 2. Remove the wifi-template from the file name AND remove the file extension. So the file should just be 'system-connections' saved on your machine
 
